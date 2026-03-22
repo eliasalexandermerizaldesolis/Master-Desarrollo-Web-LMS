@@ -1,0 +1,19 @@
+# FUEGO CRUZADO DE SEGURIDAD PARA GITHUB
+/config/database.php
+
+# Basura del sistema generada por Windows/Mac
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs (Visual Studio Code, JetBrains)
+.vscode/
+.idea/
+
+# Evitar subir carpetas completas de uploads del CMS accidentalmente
+/assets/img/uploads/*
+!/assets/img/uploads/.gitkeep
+
+# Evitar reportes temporales
+*.log
+/tmp/
