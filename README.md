@@ -10,7 +10,7 @@
 ---
 
 ## 📖 Historia de Evolución
-Originalmente concebido como un template visual (Master en CSS), este repositorio evidencia el salto intermedio hacia la lógica de servidores y bases de datos. Durante 3 fases intensivas de desarrollo, se descartaron frameworks mágicos de terceros (como Laravel o React) en favor de la pura lógica computacional nativa (**Vanilla PHP y JavaScript Puro**) para demostrar consolidación de los fundamentos web de su autor.
+Originalmente concebido como un template visual (front-end) perteneciente al aclamado curso **"Máster en CSS" impartido por Víctor Robles Web**, este repositorio evidencia la metamorfosis programática que elevó una maqueta educativa HTML/CSS estática hacia un robusto sistema operativo de base de datos. Durante 3 fases intensivas de desarrollo, se descartaron frameworks mágicos de terceros (como Laravel o React) en favor de la pura lógica computacional nativa (**Vanilla PHP y JavaScript Puro**) para demostrar consolidación de los fundamentos web de su autor.
 
 ## 🛠️ Hitos de Arquitectura Implementados
 
